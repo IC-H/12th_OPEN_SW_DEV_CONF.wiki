@@ -23,6 +23,8 @@ url : {domain}/url/sign_up/
 개인이 등록한 url을 확인 할 수 있는 화면<br>
 url : {domain}/user/url_list/
 -> 리더 팍
+
+## URL
 6. 이메일, 비밀번호 체크<br>
 1번에서 5번으로 화면 이동과정에서 이메일과 비밀번호를 체크한다. 일치시엔 5번, 불일치시에는 1번으로 리다이렉트<br>
 url : {domain}/user/check/
