@@ -8,3 +8,6 @@
 
 ## [domain_url](https://github.com/IC-H/12th_OPEN_SW_DEV_CONF/wiki/domain_url)
 도메인별 url관리 테이블
+
+## [user_url](https://github.com/IC-H/12th_OPEN_SW_DEV_CONF/wiki/user_url)
+유저별 url관리 테이블
