@@ -1,4 +1,4 @@
-# user
+# domain_mst
 
 도메인 관리 master table
 
