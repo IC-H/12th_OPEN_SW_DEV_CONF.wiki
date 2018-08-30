@@ -2,6 +2,15 @@
 
 회원정보 관리 table
 
+* id : primary key
+* email : 회원 고유 식별 id
+* password : 회원 고유 식별 password
+* created_at : 생성 날짜
+* updated_at : 업데이트 날짜
+* deleted_at : 삭제 날짜
+
+
+Create Table: CREATE TABLE \`user\` (<br>
   \`id\` int(6) NOT NULL AUTO_INCREMENT,<br>
   \`email\` varchar(50) NOT NULL,<br>
   \`password\` varchar(32) NOT NULL,<br>
