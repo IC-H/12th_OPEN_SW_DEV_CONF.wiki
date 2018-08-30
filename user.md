@@ -10,7 +10,7 @@
 * deleted_at : 삭제 날짜
 
 
-Create Table: CREATE TABLE \`user\` (<br>
+>Create Table: CREATE TABLE \`user\` (<br>
   \`id\` int(6) NOT NULL AUTO_INCREMENT,<br>
   \`email\` varchar(50) NOT NULL,<br>
   \`password\` varchar(32) NOT NULL,<br>
