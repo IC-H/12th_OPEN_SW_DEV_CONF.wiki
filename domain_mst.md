@@ -5,7 +5,7 @@
 * id : primary key
 * domain : 도메인 주소
 
-Create Table: CREATE TABLE \`domain_mst\` (<br>
+>Create Table: CREATE TABLE \`domain_mst\` (<br>
   \`id\` int(6) unsigned NOT NULL AUTO_INCREMENT,<br>
   \`domain\` varchar(50) NOT NULL,<br>
   PRIMARY KEY (\`id\`),<br>
