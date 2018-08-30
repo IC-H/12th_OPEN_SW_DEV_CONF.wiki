@@ -6,7 +6,7 @@
 * domain_id : domain_mst 테이블의 primary key (id)
 * url : 해당 도메인의 url
 
-Create Table: CREATE TABLE \`domain_url\` (<br>
+>Create Table: CREATE TABLE \`domain_url\` (<br>
   \`id\` int(6) unsigned NOT NULL AUTO_INCREMENT,<br>
   \`doamin_id\` int(6) NOT NULL,<br>
   \`url\` varchar(255) NOT NULL,<br>
