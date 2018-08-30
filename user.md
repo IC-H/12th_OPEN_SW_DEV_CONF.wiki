@@ -2,6 +2,25 @@
 
 회원정보 관리 table
 
+  \`id\` int(6) NOT NULL AUTO_INCREMENT,<br>
+  \`email\` varchar(50) NOT NULL,<br>
+  \`password\` varchar(32) NOT NULL,<br>
+  \`created_at\` datetime NOT NULL,<br>
+  \`updated_at\` datetime DEFAULT NULL,<br>
+  \`deleted_at\` datetime DEFAULT NULL,<br>
+  PRIMARY KEY (\`id\`),<br>
+  UNIQUE KEY \`email\` (\`email\`)<br>
+) ENGINE=InnoDB DEFAULT CHARSET=utf8
+
 <code class='sql'>
-test
+create table user(
+`id` int(6) auto_increment,
+`email` varchar(50) not null unique,
+`password` varchar(32) not null,
+`created_at` datetime not null,
+`updated_at` datetime default null,
+`deleted_at` datetime default null,
+primary key(id)
+);
+
 </code>
