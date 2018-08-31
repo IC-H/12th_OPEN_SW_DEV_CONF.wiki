@@ -13,7 +13,7 @@ url : {domain}/user/sign_up/
 -> 리더 팍
 3. url 검색 화면<br>
 기존의 유저들이 공지사항 등록을 위해 등록한 url을 검색 할 수 있는 화면<br>
-url : {domain}/url/search/
+url : {domain}/notice_url/search/
 -> 충진
 4. url 등록 화면<br>
 개인이 공지사항에 변경이 있을 시에 알림을 받을 수 있도록 url을 등록하는 화면, 기존에 시스템 내에 등록 되지 않을 경우에 추가하여 검색 가능하도록 한다.<br>
