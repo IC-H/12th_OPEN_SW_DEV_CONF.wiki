@@ -8,6 +8,6 @@
   `user_id` int(6) NOT NULL COMMENT 'user 테이블의 primary key (id)',
   `url_id` int(6) NOT NULL COMMENT 'domain_url 테이블의 primary key (id)',
   PRIMARY KEY (`id`),
-  UNIQUE KEY `user_id` (`user_id`,`user_url`)
+  UNIQUE KEY `user_id` (`user_id`,`url_id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 |
 ~~~
