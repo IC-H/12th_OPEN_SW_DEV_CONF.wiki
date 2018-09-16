@@ -4,9 +4,6 @@ Welcome to the 12th_OPEN_SW_DEV_CONF wiki!
 
 ## [화면](https://github.com/IC-H/12th_OPEN_SW_DEV_CONF/issues/15)
 1. [로그인 화면](https://github.com/IC-H/12th_OPEN_SW_DEV_CONF/issues/1)<br>
-개인 식별을 위한 로그인 화면<br>
-url : {domain}/user/sign_in/
--> 리더 팍
 2. [회원가입 화면](https://github.com/IC-H/12th_OPEN_SW_DEV_CONF/issues/17)<br>
 개인 식별을 위한 회원 등록 화면<br>
 url : {domain}/user/sign_up/
