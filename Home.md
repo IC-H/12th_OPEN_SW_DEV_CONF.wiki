@@ -3,7 +3,7 @@ Welcome to the 12th_OPEN_SW_DEV_CONF wiki!
 # To Do
 
 ## [화면](https://github.com/IC-H/12th_OPEN_SW_DEV_CONF/issues/15)
-1. 로그인 화면 #16<br>
+1. 로그인 화면 #16 <br>
 개인 식별을 위한 로그인 화면<br>
 url : {domain}/user/sign_in/
 -> 리더 팍
