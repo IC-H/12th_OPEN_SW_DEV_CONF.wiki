@@ -3,7 +3,7 @@ Welcome to the 12th_OPEN_SW_DEV_CONF wiki!
 # Complete
 
 ## [화면](https://github.com/IC-H/12th_OPEN_SW_DEV_CONF/issues/15)
-1. [로그인 화면](https://github.com/IC-H/12th_OPEN_SW_DEV_CONF/issues/1)<br>
+1. [로그인 화면](https://github.com/IC-H/12th_OPEN_SW_DEV_CONF/issues/16)<br>
 2. [회원가입 화면](https://github.com/IC-H/12th_OPEN_SW_DEV_CONF/issues/17)<br>
 3. [url 검색 화면](https://github.com/IC-H/12th_OPEN_SW_DEV_CONF/issues/18)<br>
 4. [url 등록 화면](https://github.com/IC-H/12th_OPEN_SW_DEV_CONF/issues/19)<br>
