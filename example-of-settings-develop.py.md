@@ -15,4 +15,9 @@ DATABASES = {
         'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
     }
 }
+
+# SECURITY WARNING: keep the secret key used in production secret!
+SECRET_KEY = ""
+
+KEY_SALT = ""
 ~~~
