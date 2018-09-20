@@ -4,7 +4,7 @@
 
 ~~~sql
 CREATE TABLE IF NOT EXISTS `yummy_spam`.`domain_url` (
-  `id` INT UNSIGNED NOT NULL,
+  `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
   `domain_id` INT(6) UNSIGNED NOT NULL COMMENT 'domain_mst 테이블의 primary key (id)',
   `url` VARCHAR(225) NOT NULL COMMENT '해당 도메인의 url',
   `is_notice` TINYINT(1) NOT NULL DEFAULT 0 COMMENT '공지사항 여부',
