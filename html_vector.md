@@ -3,7 +3,7 @@ HTML을 벡터화한 테이블
 
 ~~~sql
 CREATE TABLE IF NOT EXISTS `yummy_spam`.`html_vector` (
-  `id` INT ZEROFILL UNSIGNED NOT NULL AUTO_INCREMENT,
+  `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
   `url_id` INT UNSIGNED NOT NULL COMMENT 'domain_url 테이블의 primary key(id)',
   `lang_id` INT UNSIGNED NOT NULL COMMENT 'lang_mst 테이블의 primary key(id)',
   `tag_id` INT UNSIGNED NOT NULL COMMENT 'tag 테이블의 primary key(id)',
