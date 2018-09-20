@@ -1,4 +1,5 @@
 # lang_mst
+언어 관리 master table
 
 ~~~sql
 CREATE TABLE IF NOT EXISTS `yummy_spam`.`lang_mst` (
