@@ -9,6 +9,13 @@ ALLOWED_HOSTS = ['localhost']
 # Database
 # https://docs.djangoproject.com/en/2.1/ref/settings/#databases
 
+EMAIL_BACKEND = ''
+EMAIL_PORT = 
+EMAIL_HOST_USER = ''
+EMAIL_HOST_PASSWORD = ''
+EMAIL_HOST = ''
+EMAIL_USE_TLS = 
+
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
