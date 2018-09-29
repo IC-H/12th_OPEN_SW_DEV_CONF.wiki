@@ -11,12 +11,12 @@ CREATE TABLE IF NOT EXISTS `yummy_spam`.`html_vector_lite` (
   PRIMARY KEY (`id`),
   INDEX `fk_url_id_idx_lite` (`url_id` ASC),
   INDEX `fk_tag_id_idx_lite` (`tag_id` ASC),
-  CONSTRAINT `fk_domain_url_id`
+  CONSTRAINT `fk_domain_url_id_lite`
     FOREIGN KEY (`url_id`)
     REFERENCES `yummy_spam`.`domain_url` (`id`)
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
-  CONSTRAINT `fk_tag_id`
+  CONSTRAINT `fk_tag_id_lite`
     FOREIGN KEY (`tag_id`)
     REFERENCES `yummy_spam`.`tag` (`id`)
     ON DELETE NO ACTION
