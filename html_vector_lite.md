@@ -21,5 +21,5 @@ CREATE TABLE IF NOT EXISTS `yummy_spam`.`html_vector_lite` (
     REFERENCES `yummy_spam`.`tag` (`id`)
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
-ENGINE = InnoDB
+ENGINE = InnoDB;
 ~~~
