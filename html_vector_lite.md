@@ -9,8 +9,8 @@ CREATE TABLE IF NOT EXISTS `yummy_spam`.`html_vector_lite` (
   `tag_order` INT UNSIGNED NOT NULL DEFAULT 1 COMMENT 'HTML 파일내의 동일한 tag의 오름차순 순번',
   `depth` INT UNSIGNED NOT NULL DEFAULT 1 COMMENT 'HTML 태그의 깊이',
   PRIMARY KEY (`id`),
-  INDEX `fk_url_id_idx` (`url_id` ASC),
-  INDEX `fk_tag_id_idx` (`tag_id` ASC),
+  INDEX `fk_url_id_idx_lite` (`url_id` ASC),
+  INDEX `fk_tag_id_idx_lite` (`tag_id` ASC),
   CONSTRAINT `fk_domain_url_id`
     FOREIGN KEY (`url_id`)
     REFERENCES `yummy_spam`.`domain_url` (`id`)
