@@ -12,25 +12,25 @@ CREATE TABLE IF NOT EXISTS `yummy_spam`.`html_vector_with_depth` (
   `word_order` INT UNSIGNED NOT NULL DEFAULT 1 COMMENT 'HTML 파일내의 동일한 word의 오름차순 순번',
   `depth` INT UNSIGNED NOT NULL DEFAULT 1 COMMENT 'HTML 태그의 깊이',
   PRIMARY KEY (`id`),
-  INDEX `fk_url_id_idx` (`url_id` ASC),
-  INDEX `fk_tag_id_idx` (`tag_id` ASC),
-  INDEX `fk_lang_mst_id_idx` (`lang_id` ASC),
-  CONSTRAINT `fk_domain_url_id`
+  INDEX `fk_url_id_idx_with_depth` (`url_id` ASC),
+  INDEX `fk_tag_id_idx_with_depth` (`tag_id` ASC),
+  INDEX `fk_lang_mst_id_idx_with_depth` (`lang_id` ASC),
+  CONSTRAINT `fk_domain_url_id_with_depth`
     FOREIGN KEY (`url_id`)
     REFERENCES `yummy_spam`.`domain_url` (`id`)
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
-  CONSTRAINT `fk_lang_mst_id`
+  CONSTRAINT `fk_lang_mst_id_with_depth`
     FOREIGN KEY (`lang_id`)
     REFERENCES `yummy_spam`.`lang_mst` (`id`)
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
-  CONSTRAINT `fk_tag_id`
+  CONSTRAINT `fk_tag_id_with_depth`
     FOREIGN KEY (`tag_id`)
     REFERENCES `yummy_spam`.`tag` (`id`)
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
-  CONSTRAINT `fk_word_id`
+  CONSTRAINT `fk_word_id_with_depth`
     FOREIGN KEY (`word_id`)
     REFERENCES `yummy_spam`.`word` (`id`)
     ON DELETE NO ACTION
